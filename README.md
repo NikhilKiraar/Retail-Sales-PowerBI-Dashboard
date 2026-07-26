@@ -60,4 +60,4 @@ This project is an interactive Power BI dashboard designed to analyze retail sal
 
 ## Author
 
-**Karan**
+Nikhil kirar
